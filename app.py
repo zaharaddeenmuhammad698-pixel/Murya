@@ -467,7 +467,7 @@ EN_DRAFTS = {
     SEED_KB[0]["q"]: ("How do I check my permanent voter card (PVC)?",
                       "Go to the Independent National Electoral Commission website (inec.gov.ng), or visit its office nearest to you in Bauchi."),
     SEED_KB[1]["q"]: ("When will the 2027 election hold?",
-                      "The presidential and National Assembly elections will hold on 16 January 2027. The governorship and State House of Assembly elections will hold on 6 February 2027. Murya will tell you if INEC makes any change. Please confirm at inec.gov.ng."),
+                      "The presidential and National Assembly elections will hold on 16 January 2027. The governorship and State House of Assembly elections will hold on 6 February 2027. Murya will tell you if INEC makes any changes. Please confirm at inec.gov.ng."),
     SEED_KB[2]["q"]: ("Where do I collect my permanent voter card in Bauchi?",
                       "At the INEC office of your local government area in Bauchi."),
     SEED_KB[3]["q"]: ("Can I vote without my permanent voter card?",
